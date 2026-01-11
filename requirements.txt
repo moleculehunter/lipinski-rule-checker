@@ -1,0 +1,5 @@
+streamlit==1.50.0
+rdkit==2025.9.2
+requests==2.32.5
+streamlit-ketcher==0.0.1
+urllib3==2.6.3

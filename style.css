@@ -1,0 +1,121 @@
+/* =========================================
+   Global Layout & Container Adjustments
+   ========================================= */
+
+/* Minimize default Streamlit padding for a dashboard-like feel */
+.block-container {
+    padding-top: 3rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+/* Hide Streamlit default header decorations (hamburger menu remains accessible) */
+header[data-testid="stHeader"] {
+    background-color: transparent;
+    z-index: 1;
+}
+
+/* Reduce vertical gaps between elements for a compact layout */
+div[data-testid="stVerticalBlock"] > div {
+    gap: 0.2rem !important;
+    padding-bottom: 0rem !important;
+}
+
+/* =========================================
+   Component Styling
+   ========================================= */
+
+/* Reset H3 margins for cleaner headers */
+.main h3 {
+    margin-top: 0px !important;
+    padding-top: 0px !important;
+    margin-bottom: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+/* Tab panel adjustments */
+.stTabs [data-baseweb="tab-panel"] {
+    padding-top: 0.5rem !important;
+}
+
+/* Search Input & Form refinements */
+div[data-testid="stTextInput"] {
+    margin-bottom: 0px !important;
+}
+
+[data-testid="stForm"] {
+    border: none;
+    padding: 0;
+}
+
+/* =========================================
+   Sidebar Styling (Custom Dark Theme)
+   ========================================= */
+
+/* Background color and border for separation */
+section[data-testid="stSidebar"] {
+    background-color: #262730 !important;
+    border-right: 1px solid #363945;
+}
+
+/* Remove excessive top padding in sidebar */
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 2rem !important;
+}
+
+/* Sidebar Header Styling */
+section[data-testid="stSidebar"] h2 {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    font-size: 1.2rem !important;
+    margin-bottom: 1rem !important;
+}
+
+/* --- History Buttons Styling --- */
+
+/* Base button style: Transparent, left-aligned, no border */
+section[data-testid="stSidebar"] .stButton button {
+    width: 100% !important;
+    background: transparent !important;
+    color: #e0e0e0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-size: 0.85rem !important;
+    padding: 0.5rem !important;
+    
+    /* Flexbox properties to force left alignment */
+    display: flex !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+/* Ensure inner container stretches */
+section[data-testid="stSidebar"] .stButton button > div {
+    display: flex !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+}
+
+/* Inner text alignment fix */
+section[data-testid="stSidebar"] .stButton button p {
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+}
+
+/* Hover State */
+section[data-testid="stSidebar"] .stButton button:hover {
+    background: #363945 !important;
+    color: white !important;
+    border-radius: 5px !important;
+}
+
+/* Active/Focus State */
+section[data-testid="stSidebar"] .stButton button:active,
+section[data-testid="stSidebar"] .stButton button:focus {
+    background: #363945 !important;
+    color: white !important;
+    outline: none !important;
+}
