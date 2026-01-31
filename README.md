@@ -1,17 +1,14 @@
 # Lipinski's Rule of Five Checker
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.50-FF4B4B)
-![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-green)
-![License](https://img.shields.io/badge/License-MIT-grey)
+## View it in one click
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lipinski.streamlit.app/)
 
 ## 📌 Overview
 
 **Lipinski's Rule of Five Checker** is a specialized cheminformatics tool designed to assess the **drug-likeness** of small molecules. It evaluates whether a chemical compound possesses physicochemical properties consistent with orally active drugs in humans.
 
 The application serves as a rapid filtering tool in early-stage drug discovery, integrating real-time data retrieval from **PubChem** with an interactive molecular editor.
-
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lipinski.streamlit.app/)
 
 ## 🚀 Key Functionalities
 
