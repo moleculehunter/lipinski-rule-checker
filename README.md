@@ -11,6 +11,8 @@
 
 The application serves as a rapid filtering tool in early-stage drug discovery, integrating real-time data retrieval from **PubChem** with an interactive molecular editor.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lipinski.streamlit.app/)
+
 ## 🚀 Key Functionalities
 
 1.  **Dual Input System**
